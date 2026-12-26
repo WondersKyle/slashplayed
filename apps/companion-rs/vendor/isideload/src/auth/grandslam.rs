@@ -335,6 +335,7 @@ impl GrandSlam {
             "X-Apple-App-Info",
             HeaderValue::from_static("com.apple.gs.xcode.auth"),
         );
+                headers.insert("X-Apple-Client-App-Name", HeaderValue::from_static("Slashplayed"));
         headers.insert(
             reqwest::header::CONNECTION,
             HeaderValue::from_static("close"),
