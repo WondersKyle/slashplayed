@@ -1,0 +1,10 @@
+name: My Windows build
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    uses: ./.github/workflows/companion-rs-build.yml
+    with:
+      kit_sha256: 065e29b8503bfb812a6bd2d1aa23eec72eca38043cca98f2e6b341220c3f96cc
+      release_tag: v1.15.0
